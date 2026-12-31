@@ -1,0 +1,1 @@
+document.addEventListener('click',function(e){var x=e.target.closest&&e.target.closest('[data-u]');if(x&&x.dataset.u){e.preventDefault();e.stopPropagation();window.open(x.dataset.u,'_blank','noopener')}},true);
