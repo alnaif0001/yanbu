@@ -73,3 +73,4 @@ body:not(.p-secrets) .ph.ph.ph::after{content:"";display:block;position:absolute
 
 @media(max-width:345px){main .ty{font-size:1.05rem!important;overflow-wrap:anywhere}}
 @media(max-width:345px){main .ph h1{font-size:2rem}}
+@media(max-width:360px){main{overflow-x:clip}}

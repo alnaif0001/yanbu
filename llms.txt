@@ -51,3 +51,4 @@
 - [الجولة](https://yanbu.naifalduraywish.com/tour.html): مجسم الأرض من فوق
 - [رحلتك](https://yanbu.naifalduraywish.com/trip.html): خطة على مقاسك
 - [عن الدليل](https://yanbu.naifalduraywish.com/about.html): الإعداد والمصادر وحقوق الصور
+- [سياسة الموقع](https://yanbu.naifalduraywish.com/policy.html): موقع شخصي مستقل، والخصوصية، وطلب التصحيح أو الحذف
