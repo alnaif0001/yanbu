@@ -78,6 +78,6 @@ if('IntersectionObserver' in window&&!RM)$$('[data-n]').forEach(function(x){var 
 var rt=$('.rts');
 if(rt){var tb=$$('[role=tab]'),pl=$$('[role=tabpanel]',rt),ln=$$('.rt',rt),pp=$$('.rmap .pt',rt);
  var rs=function(k){tb.forEach(function(t,j){t.setAttribute('aria-selected',String(j===k));t.tabIndex=j===k?0:-1});pl.forEach(function(p,j){p.hidden=j!==k});ln.forEach(function(l,j){l.classList.toggle('on',j===k)});
-  var ids=tb[k].dataset.ids.split(' ');pp.forEach(function(p){p.classList.toggle('dim',ids.indexOf(p.dataset.k)<0)})};
+  var ids=tb[k].dataset.ids.split(' ');pp.forEach(function(p){p.classList.toggle('dim',ids.indexOf(p.dataset.k)<0)});rt.classList.toggle('nomap',!ids[0])};
  tb.forEach(function(t,k){on(t,'click',function(){rs(k)});on(t,'keydown',function(e){var s={ArrowLeft:1,ArrowRight:-1}[e.key];if(s){var n=(k+s+tb.length)%tb.length;tb[n].focus();rs(n)}})});rs(0)}
 })();

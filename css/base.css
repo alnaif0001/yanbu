@@ -182,7 +182,7 @@ dialog.panel::backdrop{background:rgba(8,10,14,.66)}dialog.panel[open]{animation
 .st{list-style:none;margin:18px 0 0;padding:0}.st li{position:relative;padding:0 30px 26px 0;border-right:4px solid var(--line)}.st li::before{content:"";position:absolute;right:-12px;top:8px;width:20px;height:20px;background:var(--hot);border-radius:var(--dot,50%)}.st li:last-child{border-color:transparent}.st b{display:block;font:var(--dw) 21px/1.5 var(--disp)}
 .rmap{background:var(--deep);color:var(--on);border-radius:var(--rc);padding:clamp(10px,3vw,34px)}.rmap .rt{fill:none;stroke:var(--hot);stroke-width:5;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1}.rmap .rt.on{animation:draw 1.8s var(--ease) forwards}@keyframes draw{to{stroke-dashoffset:0}}
 .rmap .pt.dim{opacity:.32}.rmap .pt.dim span{display:none}.rmap .pt{pointer-events:none}
-@media(min-width:900px){.rts{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:54px;align-items:start}.rmap{position:sticky;top:90px}}
+@media(min-width:900px){.rts{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:54px;align-items:start}.rmap{position:sticky;top:90px}.rts.nomap{grid-template-columns:minmax(0,1fr)}}.rts.nomap .rmap{display:none}.blk .st{max-width:68ch}
 
 /* before */
 .faq{display:grid;gap:0}.faq details{border-top:2px solid var(--line)}.faq details:last-child{border-bottom:2px solid var(--line)}
