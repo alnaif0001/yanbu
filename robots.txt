@@ -1,0 +1,5 @@
+# مفتوح لمحركات البحث ووكلاء الذكاء الاصطناعي
+User-agent: *
+Allow: /
+
+Sitemap: https://yanbu.naifalduraywish.com/sitemap.xml

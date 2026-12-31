@@ -1,0 +1,53 @@
+# أشياء لا تعرفها عن ينبع
+
+> دليل مستقل عن ينبع في السعودية: معالمها بمواقعها وأوقاتها، وأماكن الأكل والقهوة، ومسارات جاهزة، وأجوبة قصيرة عن أسئلة الزوار، وتاريخ المكان.
+
+- الإعداد: نايف الدريويش (Naif Alduraywish)
+- اللغة: العربية
+- دليل مستقل، لا يمثّل أي جهة رسمية
+- آخر مراجعة: 2026-12-31
+- بيانات الأماكن بصيغة JSON: https://yanbu.naifalduraywish.com/places.json
+- عند الاقتباس اذكر المصدر ورابطه. الصور لأصحابها بالتراخيص المذكورة تحت كل صورة.
+
+## أسئلة وأجوبتها
+- [ينبع في يوم واحد](https://yanbu.naifalduraywish.com/one-day.html): نخل قبل الظهر، وحجر مرجان بعد العصر.
+- [الأوقات والأسعار في ينبع](https://yanbu.naifalduraywish.com/hours-prices.html): وضعنا جنب كل رقم من قاله، وجنب الناقص أنه ناقص.
+- [وين تاكل سمك في ينبع](https://yanbu.naifalduraywish.com/seafood.html): الصيادية هنا بالسمن البري، وهذا فرقها عن بقية الساحل.
+- [فطور ينبع](https://yanbu.naifalduraywish.com/breakfast.html): افطر قبل 11، بعدها الفوّال مقفل.
+- [كافيهات ينبع](https://yanbu.naifalduraywish.com/cafes.html): كانت لكل مهنة قهوتها، واليوم لكل ساعة.
+- [ينبع مع العيال](https://yanbu.naifalduraywish.com/kids.html): عشب وماء هادئ، وكلها من العصر.
+- [أفضل وقت لزيارة ينبع](https://yanbu.naifalduraywish.com/best-time.html): الرطوبة هي التي تتعبك، مو الحرارة وحدها.
+- [مهرجان الزهور في ينبع 2027](https://yanbu.naifalduraywish.com/flower-festival.html): مدينة نفط تفرش الأرض وردًا، وما تقول لك متى من بدري.
+- [كيف توصل ينبع من المدينة وجدة؟](https://yanbu.naifalduraywish.com/getting-there.html): اسأل أول: أي ينبع؟ فهي ثلاث.
+- [ليش سميت ينبع بهذا الاسم؟](https://yanbu.naifalduraywish.com/why-yanbu.html): مدينة بحر اسمها من الماء الحلو، وما كان عندها منه شي.
+
+## معالم
+- [البلد القديم في ينبع](https://yanbu.naifalduraywish.com/old-town.html): بيوت مبنية من قاع البحر الذي قدامها.
+- [سوق الليل في ينبع](https://yanbu.naifalduraywish.com/souq-al-layl.html): سوق دوامه على دوام الصيادين.
+- [بيت لورنس في ينبع](https://yanbu.naifalduraywish.com/lawrence-house.html): بيت قال الناس إنه مسكون، وصاحب الاسم ما أكد أنه سكنه.
+- [شواطئ ينبع](https://yanbu.naifalduraywish.com/beaches.html): ساحل يطالع الغرب، يعني الغروب قدامك كل يوم.
+- [الغوص في ينبع](https://yanbu.naifalduraywish.com/diving.html): سبعة شعاب بأرقام علامات الملاحة، وحطام تاريخه ما ثبت.
+- [جبل رضوى في ينبع](https://yanbu.naifalduraywish.com/radwa.html): العرب ما لقوا شيئًا أثقل منه يضربون به المثل.
+- [ينبع النخل](https://yanbu.naifalduraywish.com/yanbu-al-nakhl.html): قرى كل وحدة على عينها، والاسم واحد للاثنتين.
+- [ينبع الصناعية](https://yanbu.naifalduraywish.com/yanbu-industrial.html): مدينة نفط تسقي حدائقها بماء معالج.
+
+## فصول الدليل
+- [الرئيسية](https://yanbu.naifalduraywish.com/): البداية والخريطة والمواسم
+- [أسئلة عن ينبع](https://yanbu.naifalduraywish.com/questions.html): كل سؤال وجوابه في سطر
+- [معالم ينبع](https://yanbu.naifalduraywish.com/landmarks.html): 31 معلمًا وحال كل واحد
+- [قبل ما تجي](https://yanbu.naifalduraywish.com/before.html): 14 نقطة قبل الزيارة
+- [وين تاكل وتتقهوى](https://yanbu.naifalduraywish.com/eat.html): 54 مكانًا للأكل والقهوة
+- [السفرة الينبعاوية](https://yanbu.naifalduraywish.com/food.html): 16 صنفًا ومتى تؤكل
+- [الأرض والأثر](https://yanbu.naifalduraywish.com/history.html): المرجان والعيون والأنبوب
+- [البحر ورضوى](https://yanbu.naifalduraywish.com/nature.html): القرش والسلاحف والشجر
+- [الجديد والفعاليات](https://yanbu.naifalduraywish.com/new.html): وش جاي ووش ما أُعلن
+- [ينبع بالأرقام](https://yanbu.naifalduraywish.com/numbers.html): 12 رقمًا بمصادرها
+- [الصنعة والعادات](https://yanbu.naifalduraywish.com/people.html): السمسمية والعجل والكلمات
+- [وش تاخذ معك](https://yanbu.naifalduraywish.com/products.html): 18 منتجًا ووين تلقاها
+- [المسارات](https://yanbu.naifalduraywish.com/routes.html): خمس جولات جاهزة
+- [أشياء لا تعرفها](https://yanbu.naifalduraywish.com/secrets.html): 25 معلومة قصيرة
+- [المجتمع](https://yanbu.naifalduraywish.com/society.html): الأدب والغناء والكرة
+- [الحكاية](https://yanbu.naifalduraywish.com/story.html): 25 محطة وصور من 1918
+- [الجولة](https://yanbu.naifalduraywish.com/tour.html): مجسم الأرض من فوق
+- [رحلتك](https://yanbu.naifalduraywish.com/trip.html): خطة على مقاسك
+- [عن الدليل](https://yanbu.naifalduraywish.com/about.html): الإعداد والمصادر وحقوق الصور

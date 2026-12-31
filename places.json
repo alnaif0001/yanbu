@@ -1,0 +1,775 @@
+{
+ "city": "ينبع",
+ "updated": "2026-12-31",
+ "source": "https://yanbu.naifalduraywish.com/",
+ "language": "ar",
+ "places": [
+  {
+   "id": "old-town",
+   "name": "حي الصور التاريخي",
+   "area": "جنوب ينبع البحر، على الماء",
+   "about": "نحو 100 بيت وراء الميناء القديم",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%8A%D9%86%D8%A8%D8%B9%20%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A%D8%A9",
+   "page": "https://yanbu.naifalduraywish.com/old-town.html"
+  },
+  {
+   "id": "souq-layl",
+   "name": "سوق الليل",
+   "area": "قلب المنطقة التاريخية",
+   "about": "سوق اسمه من ساعات دوامه",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D9%88%D9%82%20%D8%A7%D9%84%D9%84%D9%8A%D9%84%20%D9%8A%D9%86%D8%A8%D8%B9",
+   "page": "https://yanbu.naifalduraywish.com/souq-al-layl.html",
+   "note": "لم نجد ساعات معلنة في 2026. الاسم والعادة يقولان: المساء."
+  },
+  {
+   "id": "babtain",
+   "name": "بيت بابطين",
+   "area": "حي الصور",
+   "about": "36 غرفة وستة مداخل",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D9%8A%D8%AA%20%D8%A8%D8%A7%D8%A8%D8%B7%D9%8A%D9%86%20%D9%8A%D9%86%D8%A8%D8%B9%20%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A%D8%A9",
+   "page": "https://yanbu.naifalduraywish.com/lawrence-house.html",
+   "note": "لم نجد ساعات دخول معلنة في 2026."
+  },
+  {
+   "id": "lawrence",
+   "name": "بيت لورنس",
+   "area": "المنطقة التاريخية",
+   "about": "بيت هجره الناس قرنًا وقالوا: مسكون",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D9%8A%D8%AA%20%D9%84%D9%88%D8%B1%D9%86%D8%B3%20%D9%8A%D9%86%D8%A8%D8%B9",
+   "page": "https://yanbu.naifalduraywish.com/lawrence-house.html",
+   "note": "قالت الصحف في 2020 إنه مفتوح للزوار، ولم نجد ما يؤكد ساعات دخوله في 2026."
+  },
+  {
+   "id": "wall-gate",
+   "name": "سور ينبع وباب المدينة",
+   "area": "أطراف البلد القديم",
+   "about": "سور بُني على عجل وأنقذ البلد بعد قرن",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%8A%D9%86%D8%A8%D8%B9%20%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A%D8%A9",
+   "page": "https://yanbu.naifalduraywish.com/old-town.html",
+   "note": "لم نجد مصدرًا يحدد ما بقي من السور قائمًا اليوم."
+  },
+  {
+   "id": "old-harbour",
+   "name": "المرفأ القديم والمنارة",
+   "area": "واجهة المنطقة التاريخية",
+   "about": "من هنا كانت المراكب تطلع إلى السويس",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%8A%D9%86%D8%A8%D8%B9%20%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A%D8%A9",
+   "page": "https://yanbu.naifalduraywish.com/old-town.html"
+  },
+  {
+   "id": "north-corniche",
+   "name": "الكورنيش الشمالي وحديقة الفيروز",
+   "area": "شمال ينبع البحر",
+   "about": "مشية أهل البلد",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AD%D8%AF%D9%8A%D9%82%D8%A9%20%D8%A7%D9%84%D9%81%D9%8A%D8%B1%D9%88%D8%B2%20%D9%8A%D9%86%D8%A8%D8%B9",
+   "page": "https://yanbu.naifalduraywish.com/beaches.html"
+  },
+  {
+   "id": "waterfront-sinaiya",
+   "name": "الواجهة البحرية في ينبع الصناعية",
+   "area": "ساحل ينبع الصناعية",
+   "about": "11 كيلومترًا في مدينة مصافي",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D9%88%D8%A7%D8%AC%D9%87%D8%A9%20%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D8%A9%20%D9%8A%D9%86%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D9%8A%D8%A9",
+   "page": "https://yanbu.naifalduraywish.com/beaches.html"
+  },
+  {
+   "id": "sinaiya-mangrove",
+   "name": "مانجروف الواجهة",
+   "area": "داخل متنزه الواجهة، ينبع الصناعية",
+   "about": "غابة ملح بين الحديقة والمصنع",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D9%88%D8%A7%D8%AC%D9%87%D8%A9%20%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D8%A9%20%D9%8A%D9%86%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D9%8A%D8%A9",
+   "page": "https://yanbu.naifalduraywish.com/yanbu-industrial.html",
+   "note": "محمية: الفرجة من الممر، ولم نجد لوائح دخول منشورة."
+  },
+  {
+   "id": "lake",
+   "name": "بحيرة ينبع الصناعية",
+   "area": "شارع الميناء، جنب مركز الفروسية",
+   "about": "ماء وشلالات على 3 كم من البحر",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9%20%D9%8A%D9%86%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D9%8A%D8%A9",
+   "page": "https://yanbu.naifalduraywish.com/yanbu-industrial.html",
+   "geo": [
+    24.0081,
+    38.2311
+   ]
+  },
+  {
+   "id": "nawras",
+   "name": "جزيرة النورس",
+   "area": "واجهة ينبع الصناعية",
+   "about": "تدخل البحر على جسر نصف كيلومتر",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9%20%D8%A7%D9%84%D9%86%D9%88%D8%B1%D8%B3%20%D9%8A%D9%86%D8%A8%D8%B9",
+   "page": "https://yanbu.naifalduraywish.com/yanbu-industrial.html",
+   "geo": [
+    24.0068,
+    38.1523
+   ]
+  },
+  {
+   "id": "muhar",
+   "name": "جزيرة المحار",
+   "area": "غرب كورنيش ينبع الصناعية",
+   "about": "شاطئ للشروق وشاطئ للغروب",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9%20%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D8%B1%20%D9%8A%D9%86%D8%A8%D8%B9",
+   "page": "https://yanbu.naifalduraywish.com/yanbu-industrial.html",
+   "note": "لم نجد بعد اتفاقية التطوير في يناير 2025 ما يؤكد المفتوح منها. اسأل قبل أن تنوي السباحة."
+  },
+  {
+   "id": "marsa-jar",
+   "name": "مرسى الجار",
+   "area": "ساحل ينبع الصناعية",
+   "about": "اسم ميناء عمره 14 قرنًا على مرسى جديد",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B1%D8%B3%D9%89%20%D8%A7%D9%84%D8%AC%D8%A7%D8%B1%20%D9%8A%D9%86%D8%A8%D8%B9",
+   "page": "https://yanbu.naifalduraywish.com/yanbu-industrial.html"
+  },
+  {
+   "id": "flower-garden",
+   "name": "موقع مهرجان الزهور",
+   "area": "ينبع الصناعية",
+   "about": "شهر واحد في السنة يغيّر المدينة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AD%D8%AF%D9%8A%D9%82%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%A7%D8%AA%20%D9%8A%D9%86%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D9%8A%D8%A9",
+   "page": "https://yanbu.naifalduraywish.com/flower-festival.html",
+   "note": "يفتح في موسمه فقط. دورة 2026 خُتمت في مايو، ودورة 2025 بدأت آخر يناير، وموعد 2027 لم نجده معلنًا."
+  },
+  {
+   "id": "sharm",
+   "name": "شرم ينبع",
+   "area": "شمال ينبع البحر",
+   "about": "لسان بحر ينزل إليه واديان",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B4%D8%B1%D9%85%20%D9%8A%D9%86%D8%A8%D8%B9",
+   "page": "https://yanbu.naifalduraywish.com/diving.html"
+  },
+  {
+   "id": "seven-sisters",
+   "name": "الأخوات السبع",
+   "area": "عرض البحر، نحو 18 كم غرب الميناء",
+   "about": "سلسلة شعاب يقصدها أهل قرش المطرقة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%A3%D8%AE%D9%88%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B3%D8%A8%D8%B9%20%D9%8A%D9%86%D8%A8%D8%B9",
+   "page": "https://yanbu.naifalduraywish.com/diving.html",
+   "note": "رحلة قارب مع مركز غوص، والبحر هو الذي يقرر."
+  },
+  {
+   "id": "iona",
+   "name": "حطام أيونا",
+   "area": "نحو 17 كم عن الساحل",
+   "about": "باخرة بريطانية صارت شعبًا",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AD%D8%B7%D8%A7%D9%85%20%D8%A3%D9%8A%D9%88%D9%86%D8%A7%20%D9%8A%D9%86%D8%A8%D8%B9",
+   "page": "https://yanbu.naifalduraywish.com/diving.html",
+   "note": "رحلة قارب مع مركز غوص.",
+   "geo": [
+    24.05417,
+    37.8575
+   ]
+  },
+  {
+   "id": "suflani",
+   "name": "كهوف سفلاني وحطام الغلايات",
+   "area": "شعاب جنوب ينبع وقريبًا منها",
+   "about": "شمس تدخل الكهف في ساعتها",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%83%D9%87%D9%88%D9%81%20%D8%B3%D9%81%D9%84%D8%A7%D9%86%D9%8A%20%D9%88%D8%AD%D8%B7%D8%A7%D9%85%20%D8%A7%D9%84%D8%BA%D9%84%D8%A7%D9%8A%D8%A7%D8%AA%20%D9%8A%D9%86%D8%A8%D8%B9",
+   "page": "https://yanbu.naifalduraywish.com/diving.html",
+   "note": "رحلة قارب مع مركز غوص."
+  },
+  {
+   "id": "ras-baridi",
+   "name": "رأس بريدي",
+   "area": "نحو 70 كم شمال ينبع",
+   "about": "أهم شاطئ تعشيش للسلاحف في المملكة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%A3%D8%B3%20%D8%A8%D8%B1%D9%8A%D8%AF%D9%8A%20%D9%8A%D9%86%D8%A8%D8%B9",
+   "page": "https://yanbu.naifalduraywish.com/beaches.html",
+   "note": "لم نجد ما يوضح هل الشاطئ مفتوح للعموم. اسأل قبل المشوار، وفي موسم التعشيش اتركه لأهله."
+  },
+  {
+   "id": "barracuda",
+   "name": "شاطئ الباراكودا",
+   "area": "نحو 30 كم شمال المطار",
+   "about": "مرجان حي على مشية من الرمل",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B4%D8%A7%D8%B7%D8%A6%20%D8%A7%D9%84%D8%A8%D8%A7%D8%B1%D8%A7%D9%83%D9%88%D8%AF%D8%A7%20%D9%8A%D9%86%D8%A8%D8%B9",
+   "page": "https://yanbu.naifalduraywish.com/beaches.html",
+   "note": "مصدرنا دليل غوص واحد من أبريل 2026، ولم نجد ما يحدد خدمات أو إنقاذًا في المكان."
+  },
+  {
+   "id": "nakhl-valley",
+   "name": "وادي ينبع النخل وقراه",
+   "area": "نحو 55 كم شمال شرق ينبع البحر",
+   "about": "صف قرى على اسم عيونها",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%8A%D9%86%D8%A8%D8%B9%20%D8%A7%D9%84%D9%86%D8%AE%D9%84",
+   "page": "https://yanbu.naifalduraywish.com/yanbu-al-nakhl.html"
+  },
+  {
+   "id": "alqamiya",
+   "name": "عين العلقمية",
+   "area": "قرية العلقمية، ينبع النخل",
+   "about": "رجعت بفلوس أهلها وسنة شغل",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%B9%D9%84%D9%82%D9%85%D9%8A%D8%A9%20%D9%8A%D9%86%D8%A8%D8%B9%20%D8%A7%D9%84%D9%86%D8%AE%D9%84",
+   "page": "https://yanbu.naifalduraywish.com/yanbu-al-nakhl.html",
+   "note": "آخر ما وجدناه يذكرها بين العيون الجارية من مايو 2024."
+  },
+  {
+   "id": "ajlan",
+   "name": "عين عجلان ومزارعها",
+   "area": "ينبع النخل",
+   "about": "أهلها يحفظون يوم رجوعها",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B9%D9%8A%D9%86%20%D8%B9%D8%AC%D9%84%D8%A7%D9%86%20%D9%8A%D9%86%D8%A8%D8%B9%20%D8%A7%D9%84%D9%86%D8%AE%D9%84",
+   "page": "https://yanbu.naifalduraywish.com/yanbu-al-nakhl.html",
+   "note": "الجريان مربوط بالمطر. اسأل أهل القرية قبل المشوار."
+  },
+  {
+   "id": "jabriya-souq",
+   "name": "سوق الجابرية",
+   "area": "الجابرية، ينبع النخل",
+   "about": "سوق قوافل بين الشام ومكة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%AC%D8%A7%D8%A8%D8%B1%D9%8A%D8%A9%20%D9%8A%D9%86%D8%A8%D8%B9%20%D8%A7%D9%84%D9%86%D8%AE%D9%84",
+   "page": "https://yanbu.naifalduraywish.com/yanbu-al-nakhl.html",
+   "note": "لم نجد في 2025 و2026 ما يؤكد أن الدكاكين تفتح."
+  },
+  {
+   "id": "ushayra",
+   "name": "موقع العشيرة",
+   "area": "ينبع النخل",
+   "about": "رحى ومدقات من القرن الثالث",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%B9%D8%B4%D9%8A%D8%B1%D8%A9%20%D9%8A%D9%86%D8%A8%D8%B9%20%D8%A7%D9%84%D9%86%D8%AE%D9%84",
+   "page": "https://yanbu.naifalduraywish.com/yanbu-al-nakhl.html",
+   "note": "موقع أثري مفتوح بلا خدمات، ولم نجد لوحة أو ساعات زيارة منشورة."
+  },
+  {
+   "id": "lulua",
+   "name": "جبل لولوة وقلعته",
+   "area": "نحو 8 كم من ينبع النخل",
+   "about": "جبل مدوّر على راسه قلعة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AC%D8%A8%D9%84%20%D9%84%D9%88%D9%84%D9%88%D8%A9%20%D9%88%D9%82%D9%84%D8%B9%D8%AA%D9%87%20%D9%8A%D9%86%D8%A8%D8%B9",
+   "page": "https://yanbu.naifalduraywish.com/yanbu-al-nakhl.html",
+   "note": "بلا بوابة ولا خدمات."
+  },
+  {
+   "id": "radwa",
+   "name": "جبال رضوى",
+   "area": "شمال شرق ينبع",
+   "about": "2,282 مترًا فوق سهل البحر",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AC%D8%A8%D9%84%20%D8%B1%D8%B6%D9%88%D9%89",
+   "page": "https://yanbu.naifalduraywish.com/radwa.html"
+  },
+  {
+   "id": "radwa-meeting",
+   "name": "سهل لقاء رضوى",
+   "area": "السهل بين ينبع والجبل",
+   "about": "ألفا خيمة وملكان في يناير 1945",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D9%87%D9%84%20%D9%84%D9%82%D8%A7%D8%A1%20%D8%B1%D8%B6%D9%88%D9%89%20%D9%8A%D9%86%D8%A8%D8%B9",
+   "page": "https://yanbu.naifalduraywish.com/radwa.html",
+   "note": "أرض مفتوحة، ولم نجد معلمًا يحدد الموضع بالضبط."
+  },
+  {
+   "id": "spring-wadis",
+   "name": "أودية الربيع شرق ينبع وشمالها",
+   "area": "واسط وأبو قرن وتلعة نزاء وأطراف رضوى",
+   "about": "أسبوع أخضر بعد المطر",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A3%D9%88%D8%AF%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B1%D8%A8%D9%8A%D8%B9%20%D8%B4%D8%B1%D9%82%20%D9%8A%D9%86%D8%A8%D8%B9%20%D9%88%D8%B4%D9%85%D8%A7%D9%84%D9%87%D8%A7%20%D9%8A%D9%86%D8%A8%D8%B9",
+   "page": "https://yanbu.naifalduraywish.com/radwa.html",
+   "note": "مرتبطة بالمطر. لا تدخل واديًا وفي السماء غيم أو إنذار سيول."
+  },
+  {
+   "id": "jar",
+   "name": "ميناء الجار الأثري",
+   "area": "شمال الرايس، محافظة بدر",
+   "about": "ميناء المدينة قبل ينبع",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%8A%D9%86%D8%A7%D8%A1%20%D8%A7%D9%84%D8%AC%D8%A7%D8%B1%20%D8%A7%D9%84%D8%A3%D8%AB%D8%B1%D9%8A%20%D8%A7%D9%84%D8%B1%D8%A7%D9%8A%D8%B3%20%D8%A8%D8%AF%D8%B1",
+   "page": "https://yanbu.naifalduraywish.com/landmarks.html",
+   "note": "موقع أثري عليه شبك حماية. تشوفه من برا، وقربه مبنى لحرس الحدود فلا تصوّر جهته."
+  },
+  {
+   "id": "faraa-castle",
+   "name": "قلعة الفرع، قصر البنت",
+   "area": "نحو 10 كم جنوب بلدة العيص، محافظة العيص",
+   "about": "قلعة سوداء من حجر البركان",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D9%84%D8%B9%D8%A9%20%D8%A7%D9%84%D9%81%D8%B1%D8%B9%20%D8%A7%D9%84%D8%B9%D9%8A%D8%B5",
+   "page": "https://yanbu.naifalduraywish.com/landmarks.html",
+   "note": "حولها سياج معدني، ولم نجد ساعات زيارة منشورة."
+  },
+  {
+   "id": "e-jaddaf",
+   "name": "منتزه ومطعم الجداف للمأكولات البحرية",
+   "area": "حي الصيادة، طريق الملك عبدالله",
+   "about": "مطعم بحري في وسط منتزه: غرف خاصة للعوائل فيها كنب وتلفزيون، ومسطحات خضراء تكمّل فيها الشاي بعد الغداء. والروبيان هو الطبق الذي يتكرر في كلام زواره.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%86%D8%AA%D8%B2%D9%87%20%D9%88%D9%85%D8%B7%D8%B9%D9%85%20%D8%A7%D9%84%D8%AC%D8%AF%D8%A7%D9%81%20%D9%84%D9%84%D9%85%D8%A3%D9%83%D9%88%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D8%A9%20%D9%8A%D9%86%D8%A8%D8%B9",
+   "page": "https://yanbu.naifalduraywish.com/eat.html",
+   "note": "يوميًا من الظهر إلى نحو 1 ليلًا حسب صفحة نوفمبر 2026. عن واندرلوق"
+  },
+  {
+   "id": "e-marsah-royal",
+   "name": "مطعم المرساة للأسماك",
+   "area": "الهيئة الملكية، طريق الملك عبدالله",
+   "about": "تختار سمكتك بنفسك من المعروض وتقول كيف تبيها، ناجل على الفحم أو هامور في الفرن. ومدح زائر جلسة السطح التي تشوف منها البحر، فاسأل عنها قبل ما تجلس تحت. ولهم فرع ثانٍ جنب الحديقة التراثية في السور.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A7%D9%84%D9%85%D8%B1%D8%B3%D8%A7%D8%A9%20%D9%84%D9%84%D8%A3%D8%B3%D9%85%D8%A7%D9%83%20%D8%A7%D9%84%D9%87%D9%8A%D8%A6%D8%A9%20%D8%A7%D9%84%D9%85%D9%84%D9%83%D9%8A%D8%A9%20%D9%8A%D9%86%D8%A8%D8%B9",
+   "page": "https://yanbu.naifalduraywish.com/eat.html",
+   "note": "يوميًا 10 صباحًا إلى 1 ليلًا حسب صفحة ديسمبر 2026. عن ريستورانت غورو"
+  },
+  {
+   "id": "e-dolphin",
+   "name": "مطعم ومقهى دولفن بيتش",
+   "area": "منتجع دولفن بيتش، شمال ينبع البحر",
+   "about": "يفتح 7 الصباح، يعني تقدر تفطر والبحر قدامك قبل ما يصحى الشاطئ. القائمة تلف من السمك والشوربة إلى المحمرة، وبعض الزوار يشوف السعر أعلى من المتوقع.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Dolphin%20Beach%20Restaurant%20Yanbu",
+   "page": "https://yanbu.naifalduraywish.com/eat.html",
+   "note": "يوميًا 7 صباحًا إلى 12 ليلًا حسب صفحة ديسمبر 2026. عن ريستورانت غورو"
+  },
+  {
+   "id": "e-ahlam-marina",
+   "name": "مرسى الأحلام",
+   "area": "شرم ينبع",
+   "about": "مطعم ومقهى على رصيف في الشرم، جلساته الخارجية على البحر مباشرة وفيه ركن ألعاب للصغار. ومن نفس الرصيف يطلع قارب بأجرة، فتأكل وتركب من مكان واحد.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B1%D8%B3%D9%89%20%D8%A7%D9%84%D8%A3%D8%AD%D9%84%D8%A7%D9%85%20%D8%B4%D8%B1%D9%85%20%D9%8A%D9%86%D8%A8%D8%B9",
+   "page": "https://yanbu.naifalduraywish.com/eat.html",
+   "note": "مكتوب أنه يفتح 24 ساعة، والأثاث قديم على قول أحد الزوار. عن ريستورانت غورو"
+  },
+  {
+   "id": "e-qarafi",
+   "name": "القرافي للمأكولات البحرية",
+   "area": "شارع عثمان بن عفان",
+   "about": "اسم له أكثر من فرع في ينبع البحر، وشغله الأساسي المقلي: سمك وروبيان ورز بالسمك. آراء الزوار فيه متفاوتة، فجرّبه بطلب صغير أول مرة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D9%81%D9%8A%20%D9%84%D9%84%D9%85%D8%A3%D9%83%D9%88%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D8%A9%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%B9%D8%AB%D9%85%D8%A7%D9%86%20%D8%A8%D9%86%20%D8%B9%D9%81%D8%A7%D9%86%20%D9%8A%D9%86%D8%A8%D8%B9",
+   "page": "https://yanbu.naifalduraywish.com/eat.html",
+   "note": "يوميًا 11 صباحًا إلى 12 ليلًا حسب صفحة نوفمبر 2026. عن ريستورانت غورو"
+  },
+  {
+   "id": "e-saraya-sarah",
+   "name": "سرايا سارة",
+   "area": "شارع الملك عبدالله، مقابل بوابة الميناء الشمالية، قريب من ميناء ينبع",
+   "about": "عنوانه يقول قصته: سمك قدام بوابة الميناء. جرّب الروبيان بجوز الهند والطحينة التي مدحها أكثر من زائر، واجلس برا على الساحة إذا الجو يسمح.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D8%B1%D8%A7%D9%8A%D8%A7%20%D8%B3%D8%A7%D8%B1%D8%A9%20%D9%8A%D9%86%D8%A8%D8%B9",
+   "page": "https://yanbu.naifalduraywish.com/eat.html",
+   "note": "يوميًا من 12 ظهرًا إلى 12 ليلًا، والخميس والجمعة إلى 1. عن ريستورانت غورو"
+  },
+  {
+   "id": "e-kaylah",
+   "name": "كيلة لاونج",
+   "area": "طريق الملك خالد، ينبع البحر",
+   "about": "الصباح فطور عربي وأوروبي من الساعة 6، والليل تخفت الإضاءة ويصير جلسة. ديكوره بوهيمي مع موسيقى هادية، وعنده قائمة مشروبات باردة خاصة به.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%83%D9%8A%D9%84%D8%A9%20Kaylah%20%D9%8A%D9%86%D8%A8%D8%B9%20%D8%B7%D8%B1%D9%8A%D9%82%20%D8%A7%D9%84%D9%85%D9%84%D9%83%20%D8%AE%D8%A7%D9%84%D8%AF",
+   "page": "https://yanbu.naifalduraywish.com/eat.html",
+   "note": "يوميًا من 6 صباحًا إلى 12:30 ليلًا، والخميس والجمعة إلى 1:30. عن كوبي"
+  },
+  {
+   "id": "e-cups-sea",
+   "name": "Cups & Sea Coffee",
+   "area": "حي الشواطئ، قريب من الواجهة البحرية في ينبع الصناعية",
+   "about": "شرفته على البحر، وهذا هو سبب شهرته أكثر من ديكوره الداخلي. إن كنت جاي للفطور فتعال قبل 12، لأن زائرًا اكتشف أنه يقف الظهر من غير لوحة تقول ذلك.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Cups%20%26%20Sea%20Coffee%20Yanbu",
+   "page": "https://yanbu.naifalduraywish.com/eat.html",
+   "note": "يوميًا 6 صباحًا إلى 3 ليلًا حسب صفحة ديسمبر 2026. عن ريستورانت غورو"
+  },
+  {
+   "id": "e-ulfat",
+   "name": "مطبق ألفت الحلواني",
+   "area": "سوق الزكري التجاري، شارع تهامة، رضوى 8",
+   "about": "محل مطبق داخل سوق الزكري في رضوى 8، بعيد عن مولات الواجهة وزحمتها. ومطعم فطور شعبي باسم الجزيرة مسجل في نفس الشارع، فاسأل عنه وأنت هناك.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%A8%D9%82%20%D8%A3%D9%84%D9%81%D8%AA%20%D8%A7%D9%84%D8%AD%D9%84%D9%88%D8%A7%D9%86%D9%8A%20%D8%B3%D9%88%D9%82%20%D8%A7%D9%84%D8%B2%D9%83%D8%B1%D9%8A%20%D9%8A%D9%86%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D9%8A%D8%A9",
+   "page": "https://yanbu.naifalduraywish.com/eat.html",
+   "note": "الدوام غير منشور عندنا، فاتصل قبل. عن فورسكوير"
+  },
+  {
+   "id": "e-jazira",
+   "name": "مطعم فول الجزيرة للأكلات الشعبية",
+   "area": "شارع الأمير سعود بن ثنيان، ينبع الصناعية",
+   "about": "فوّال أهل الصناعية بفترتين، الفجر إلى الضحى ثم من المغرب. فيه تميس بالجبن، وزائر في الصيف قال إن الجبن صار أقل من أول، فاطلب زيادة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D9%81%D9%88%D9%84%20%D8%A7%D9%84%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9%20%D9%84%D9%84%D8%A3%D9%83%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A%D8%A9%20%D9%8A%D9%86%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D9%8A%D8%A9",
+   "page": "https://yanbu.naifalduraywish.com/eat.html",
+   "note": "يوميًا 5 إلى 11 صباحًا، ثم 6:30 إلى 11:30 مساءً. عن ريستورانت غورو"
+  },
+  {
+   "id": "e-triple-point",
+   "name": "تريبل بوينت كافيه",
+   "area": "ينبع الصناعية",
+   "about": "مقهى مسائي بجلسات داخل وخارج، يفتح 4 العصر ويسهر إلى 3. القهوة ثابتة على كلام زواره، أما كيكة التمر فناس معها وناس ضدها.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AA%D8%B1%D9%8A%D8%A8%D9%84%20%D8%A8%D9%88%D9%8A%D9%86%D8%AA%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Triple%20Point%20Coffee%20%D9%8A%D9%86%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D9%8A%D8%A9",
+   "page": "https://yanbu.naifalduraywish.com/eat.html",
+   "note": "يوميًا 4 عصرًا إلى 3 ليلًا. عن ريستورانت غورو"
+  },
+  {
+   "id": "e-nrg",
+   "name": "إن أر جي قهوة مختصة",
+   "area": "حي الصبح، ينبع الصناعية",
+   "about": "اختصاصه القهوة المقطرة والكرواسون، والكوكيز لها نصيبها من المديح. مكتوب أنه يفتح 24 ساعة، يعني تلقاه قبل رحلة غوص بدري أو بعد وردية ليل.",
+   "map": "https://www.google.com/maps/search/?api=1&query=NRG%20Experience%20Speciality%20Coffee%20Yanbu",
+   "page": "https://yanbu.naifalduraywish.com/eat.html",
+   "note": "مكتوب أنه يفتح 24 ساعة. عن ريستورانت غورو"
+  },
+  {
+   "id": "e-usul-omar",
+   "name": "أصول القهوة، شارع عمر بن الخطاب",
+   "area": "شارع عمر بن الخطاب، ينبع البحر",
+   "about": "الفرع الذي ما يسكّر، مكتوب عليه 24 ساعة كل الأسبوع. حلاه يميل للنكهات القريبة منا، كيكة زعفران وكيكة عسل، والكورتادو من أكثر ما يُطلب.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A3%D8%B5%D9%88%D9%84%20%D8%A7%D9%84%D9%82%D9%87%D9%88%D8%A9%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%B9%D9%85%D8%B1%20%D8%A8%D9%86%20%D8%A7%D9%84%D8%AE%D8%B7%D8%A7%D8%A8%20%D9%8A%D9%86%D8%A8%D8%B9",
+   "page": "https://yanbu.naifalduraywish.com/eat.html",
+   "note": "مكتوب أنه يفتح 24 ساعة. عن ريستورانت غورو"
+  },
+  {
+   "id": "e-usul-nawras",
+   "name": "أصول القهوة، جزيرة النورس",
+   "area": "جزيرة النورس، ينبع الصناعية",
+   "about": "الاسم الينبعاوي نفسه، لكن هذه المرة على جزيرة النورس في واجهة الصناعية. خذ كوبك وامش على طرف الجزيرة، فالماء حولك من أكثر من جهة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A3%D8%B5%D9%88%D9%84%20%D8%A7%D9%84%D9%82%D9%87%D9%88%D8%A9%20%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9%20%D8%A7%D9%84%D9%86%D9%88%D8%B1%D8%B3%20%D9%8A%D9%86%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D9%8A%D8%A9",
+   "page": "https://yanbu.naifalduraywish.com/eat.html",
+   "note": "تأكد من عمل الفرع قبل المشوار، صفحته غير مؤرخة. عن فورسكوير"
+  },
+  {
+   "id": "e-ratio",
+   "name": "ريشيو للقهوة المختصة",
+   "area": "شارع عمر بن الخطاب، ينبع البحر",
+   "about": "وقته الليل، وجلسته المسائية هي التي امتدحها زائر في الخريف. قهوة اليوم عنده حظ ونصيب، فاسأل عن المحصول قبل ما تطلب، ومعها وافل أو كريم بروليه.",
+   "map": "https://www.google.com/maps/search/?api=1&query=RATIO%20Speciality%20Coffee%20Yanbu%20%D8%B9%D9%85%D8%B1%20%D8%A8%D9%86%20%D8%A7%D9%84%D8%AE%D8%B7%D8%A7%D8%A8",
+   "page": "https://yanbu.naifalduraywish.com/eat.html",
+   "note": "مكتوب أنه يفتح 24 ساعة. عن ريستورانت غورو"
+  },
+  {
+   "id": "e-guzel-saray",
+   "name": "قوزيل سراي",
+   "area": "سكاي سنتر، طريق الملك عبدالله، حي الصيادة",
+   "about": "تركي من الفطور إلى آخر الليل، والمشاوي المشكلة أول ما يوصي به زواره. موقعه في نفس مجمع منتزه الجداف، فالعائلة تنقسم بين مشوي وسمك وتلتقي على الشاي.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Guzel%20Saray%20%D9%82%D9%88%D8%B2%D9%8A%D9%84%20%D8%B3%D8%B1%D8%A7%D9%8A%20%D9%8A%D9%86%D8%A8%D8%B9",
+   "page": "https://yanbu.naifalduraywish.com/eat.html",
+   "note": "يوميًا 6 صباحًا إلى 1 ليلًا، والخميس والجمعة إلى 2. عن ريستورانت غورو"
+  },
+  {
+   "id": "e-nedaa",
+   "name": "فطور نداء",
+   "area": "طريق الأمير مقرن، ينبع البحر",
+   "about": "يفتح 5 الفجر على طريق الأمير مقرن، ويرجع بعد العصر لفطور متأخر. الفلافل أضمن طلب فيه، بينما الشكشوكة لها من اشتكى منها هذا الخريف.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Nedaa%20Breakfast%20Yanbu%20%D9%86%D8%AF%D8%A7%D8%A1%20%D9%8A%D9%86%D8%A8%D8%B9",
+   "page": "https://yanbu.naifalduraywish.com/eat.html",
+   "note": "من 5 صباحًا إلى نحو 1:30 ظهرًا، ثم من 4 عصرًا إلى 12 ليلًا، والأحد صباحًا فقط. عن ريستورانت غورو"
+  },
+  {
+   "id": "e-tabur-rc",
+   "name": "كافتيريا طابور، فرع الهيئة",
+   "area": "الهيئة الملكية، طريق الملك عبدالعزيز، قريب من الواجهة البحرية في ينبع الصناعية",
+   "about": "كرك وساندويتش بيض بالجبن في أي ساعة، لأن المكتوب أنها ما تسكّر. الطلب سفري وسريع على كلام زبونها، فخذه معك إلى الواجهة البحرية.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%83%D8%A7%D9%81%D8%AA%D9%8A%D8%B1%D9%8A%D8%A7%20%D8%B7%D8%A7%D8%A8%D9%88%D8%B1%20%D8%A7%D9%84%D9%87%D9%8A%D8%A6%D8%A9%20%D8%A7%D9%84%D9%85%D9%84%D9%83%D9%8A%D8%A9%20%D9%8A%D9%86%D8%A8%D8%B9",
+   "page": "https://yanbu.naifalduraywish.com/eat.html",
+   "note": "مكتوب أنها تفتح 24 ساعة. عن ريستورانت غورو"
+  },
+  {
+   "id": "e-khaleej-nakhl",
+   "name": "مطعم الخليج للأكلات الشعبية",
+   "area": "ينبع النخل",
+   "about": "افطر هنا قبل جولة العيون: معصوب وفول وعدس وشكشوكة وكبدة من الساعة 6. راجع طلبك قبل ما تطلع، لأن زائرًا طلب فول وجاه عدس.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC%20%D9%84%D9%84%D8%A7%D9%83%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A%D8%A9%20%D9%8A%D9%86%D8%A8%D8%B9%20%D8%A7%D9%84%D9%86%D8%AE%D9%84",
+   "page": "https://yanbu.naifalduraywish.com/eat.html",
+   "note": "يوميًا 6 صباحًا إلى 11 مساءً. عن ريستورانت غورو"
+  },
+  {
+   "id": "e-lujain-bakery",
+   "name": "مخبز لجين",
+   "area": "ينبع النخل",
+   "about": "فطائر من مخبز القرية تاخذها معك تحت النخل. جبنة الفطائر تطلع في المساء أكثر من الصباح على كلام زبائن قدامى، وجنبها بقالة لباقي الأغراض.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AE%D8%A8%D8%B2%20%D9%84%D8%AC%D9%8A%D9%86%20%D9%8A%D9%86%D8%A8%D8%B9%20%D8%A7%D9%84%D9%86%D8%AE%D9%84",
+   "page": "https://yanbu.naifalduraywish.com/eat.html",
+   "note": "8:45 صباحًا إلى 12:15 ظهرًا، ثم 4:30 عصرًا إلى 11:45 مساءً. عن ريستورانت غورو"
+  },
+  {
+   "id": "e-awj-albun",
+   "name": "مقهى أوج البن",
+   "area": "ينبع النخل",
+   "about": "قهوة وماتشا وبان كيك في وسط الواحة، وله قعدة خارجية. ينفعك محطة أخيرة قبل طريق الرجعة إلى البحر، ومكتوب أنه يفتح طول اليوم.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%82%D9%87%D9%89%20%D8%A3%D9%88%D8%AC%20%D8%A7%D9%84%D8%A8%D9%86%20%D9%8A%D9%86%D8%A8%D8%B9%20%D8%A7%D9%84%D9%86%D8%AE%D9%84",
+   "page": "https://yanbu.naifalduraywish.com/eat.html",
+   "note": "مكتوب أنه يفتح 24 ساعة. عن ريستورانت غورو"
+  },
+  {
+   "id": "e-oros",
+   "name": "أوروز كافي",
+   "area": "شارع خالد بن الوليد، حي الأندلس، ينبع الصناعية",
+   "about": "من أكثر مقاهي الصناعية التي علّق عليها الناس في فورسكوير، بنحو 29 تعليقًا وتقييم 8.5. موقعه في حي الأندلس، فتشوف فيه المدينة الصناعية من جهة أحيائها.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%88%D8%B1%D9%88%D8%B2%20%D9%83%D8%A7%D9%81%D9%8A%20Oros%20Cafe%20%D9%8A%D9%86%D8%A8%D8%B9%20%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D9%8A%D8%A9",
+   "page": "https://yanbu.naifalduraywish.com/eat.html",
+   "note": "تأكد من الدوام، صفحته غير مؤرخة. عن فورسكوير"
+  },
+  {
+   "id": "e-baraka-rayis",
+   "name": "مطعم البركة",
+   "area": "الرايس، محافظة بدر",
+   "about": "الرايس قرية صيادين جنوب ينبع وتتبع محافظة بدر، وهذا من أكثر مطاعمها تقييمًا بأكثر من 1800 تقييم. السمك طازج على كلام الزوار، لكن اسأل عن سعر الكيلو قبل الوزن لأن بعضهم تفاجأ بالفاتورة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A7%D9%84%D8%A8%D8%B1%D9%83%D8%A9%20%D9%84%D9%84%D8%A3%D8%B3%D9%85%D8%A7%D9%83%20%D8%A7%D9%84%D8%B1%D8%A7%D9%8A%D8%B3%20%D8%A8%D8%AF%D8%B1",
+   "page": "https://yanbu.naifalduraywish.com/eat.html",
+   "note": "يوميًا من نحو 11:30 صباحًا إلى 1:30 ليلًا. عن ريستورانت غورو"
+  },
+  {
+   "id": "e-manifa",
+   "name": "محانذ ومطاعم منيفة",
+   "area": "طريق الملك فهد، ينبع الصناعية",
+   "about": "محانذ ومندي على الرز، يعني لحم ودجاج من مطبخ الجنوب واليمن في مدينة المصانع. له قعدة خارجية، ويسهر إلى 2 الليل كل يوم.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AD%D8%A7%D9%86%D8%B0%20%D9%88%D9%85%D8%B7%D8%A7%D8%B9%D9%85%20%D9%85%D9%86%D9%8A%D9%81%D9%87%203%20%D8%B7%D8%B1%D9%8A%D9%82%20%D8%A7%D9%84%D9%85%D9%84%D9%83%20%D9%81%D9%87%D8%AF%20%D9%8A%D9%86%D8%A8%D8%B9",
+   "page": "https://yanbu.naifalduraywish.com/eat.html",
+   "note": "يوميًا 11 صباحًا إلى 2 ليلًا، والجمعة من 1 ظهرًا. عن ريستورانت غورو"
+  },
+  {
+   "id": "e-ragheed",
+   "name": "مطعم رغيد",
+   "area": "فندق سارية، جزيرة المحار، الهيئة الملكية، قريب من الواجهة البحرية في ينبع الصناعية",
+   "about": "مطعم فندق على جزيرة المحار في ينبع الصناعية، يقدم الوجبات الثلاث بأطباق شرقية وعالمية. اطلب الجلسة الخارجية على الشاطئ إذا كان الجو معتدلًا، والبوفيه الصباحي ينتهي 10.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Sariya%20Hotel%20Yanbu%20Ragheed%20Restaurant",
+   "page": "https://yanbu.naifalduraywish.com/eat.html",
+   "note": "الفطور 6:30 إلى 10 صباحًا، ولباقي الوجبات اسأل الفندق. عن هوتيلز دوت كوم"
+  },
+  {
+   "id": "e-fay-sariya",
+   "name": "مطعم وتراس في",
+   "area": "فندق سارية، جزيرة المحار، الهيئة الملكية، قريب من الواجهة البحرية في ينبع الصناعية",
+   "about": "على شاطئ الفندق مباشرة، ومطبخه متوسطي للغداء والعشاء. احجز طاولة التراس قبل المغرب بنصف ساعة، فالشمس هنا تنزل في البحر.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Fay%20Restaurant%20Sariya%20Hotel%20Yanbu",
+   "page": "https://yanbu.naifalduraywish.com/eat.html",
+   "note": "للغداء والعشاء، والساعات عند الفندق. عن هوتيلز دوت كوم"
+  },
+  {
+   "id": "e-ghroub",
+   "name": "غروب لاونج",
+   "area": "فندق سارية، جزيرة المحار، الهيئة الملكية، قريب من الواجهة البحرية في ينبع الصناعية",
+   "about": "قهوة ومعجنات من ردهة تطل على المسبح والبحر وراءه. خيار هادئ لمن يبي المنظر من غير وجبة كاملة، والاسم يقول لك متى تجي.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Ghroub%20Lounge%20Sariya%20Hotel%20Yanbu",
+   "page": "https://yanbu.naifalduraywish.com/eat.html",
+   "note": "يوميًا، والساعات عند الفندق. عن هوسبيتاليتي نت"
+  },
+  {
+   "id": "e-maresco-rayis",
+   "name": "مطعم ماريسكو للمأكولات البحرية",
+   "area": "شارع الكورنيش، الرايس، محافظة بدر",
+   "about": "على شارع كورنيش الرايس، فتأكل وتكمل مشيك على البحر. طاجنه فلفله الأسود واضح، فقل لهم يخففونه لو معك صغار.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D9%85%D8%A7%D8%B1%D9%8A%D8%B3%D9%83%D9%88%20%D9%84%D9%84%D9%85%D8%A7%D9%83%D9%88%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B1%D8%A7%D9%8A%D8%B3",
+   "page": "https://yanbu.naifalduraywish.com/eat.html",
+   "note": "يوميًا 12 ظهرًا إلى 1 ليلًا. عن ريستورانت غورو"
+  },
+  {
+   "id": "e-amwaj",
+   "name": "مطعم أمواج الإبحار للمأكولات البحرية",
+   "area": "ينبع البحر",
+   "about": "الكاليماري هو اسم المكان عند زواره، ويجي مقلي أو مع البطاطس. ويسهر المطعم إلى 2 ليلًا، فهو من خيارات السمك المتأخرة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A7%D9%85%D9%88%D8%A7%D8%AC%20%D8%A7%D9%84%D8%A7%D8%A8%D8%AD%D8%A7%D8%B1%20%D9%84%D9%84%D9%85%D8%A3%D9%83%D9%88%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D8%A9%20%D9%8A%D9%86%D8%A8%D8%B9",
+   "page": "https://yanbu.naifalduraywish.com/eat.html",
+   "note": "يوميًا 12:30 ظهرًا إلى 2 ليلًا حسب صفحة نوفمبر 2026. عن ريستورانت غورو"
+  },
+  {
+   "id": "e-abu-hamza",
+   "name": "أبو حمزة للمأكولات البحرية",
+   "area": "البلد القديمة",
+   "about": "سمك في البلد القديمة نفسها، فتمشي من بيوت المرجان إلى الطاولة. اطلب الصيادية أو الرز الأبيض مع المقلي، والشوربة البحرية من أكثر ما يُذكر عنده.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D8%A8%D9%88%D8%AD%D9%85%D8%B2%D8%A9%20%D9%84%D9%84%D9%85%D8%A7%D9%83%D9%88%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D8%A9%20%D9%8A%D9%86%D8%A8%D8%B9%20%D8%A7%D9%84%D8%A8%D9%84%D8%AF%20%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9",
+   "page": "https://yanbu.naifalduraywish.com/eat.html",
+   "note": "يوميًا من 12 ظهرًا إلى منتصف الليل تقريبًا. عن ريستورانت غورو"
+  },
+  {
+   "id": "e-sandyan",
+   "name": "سانديان",
+   "area": "طريق الأمير عبدالمجيد بن عبدالعزيز، قريب من كورنيش ينبع البحر",
+   "about": "نصه مطعم ونصه مقهى، والجلوس فيه هادئ وله طاولات برا. كيكة العسل طلعت أحسن من البيتزا عند زواره.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D8%A7%D9%86%D8%AF%D9%8A%D8%A7%D9%86%20Sandyan%20%D9%8A%D9%86%D8%A8%D8%B9",
+   "page": "https://yanbu.naifalduraywish.com/eat.html",
+   "note": "من 1 ظهرًا إلى 1 ليلًا، ونهاية الأسبوع إلى 2. عن ريستورانت غورو"
+  },
+  {
+   "id": "e-zam-albalad",
+   "name": "زام البلد",
+   "area": "ينبع البحر",
+   "about": "يفتح 6 الصباح ويسكّر بعد 2 الليل، فيصلح لفطور قبل البحر أو سهرة بعده. الزوار يوصفون جلسته بأنها مثل البيت، ومن حلاه كيكة الفستق.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B2%D8%A7%D9%85%20%D8%A7%D9%84%D8%A8%D9%84%D8%AF%20%D9%8A%D9%86%D8%A8%D8%B9",
+   "page": "https://yanbu.naifalduraywish.com/eat.html",
+   "note": "يوميًا من 6 صباحًا إلى 2:30 ليلًا، والخميس والجمعة إلى 3. عن ريستورانت غورو"
+  },
+  {
+   "id": "e-samak-albalad",
+   "name": "أسماك ينبع البلد",
+   "area": "طريق الملك عبدالله",
+   "about": "روبيان وسمك مقلي وأسماك على الشواية، وداخله ديكور غير معتاد في مطاعم السمك. آراء الأشهر الأخيرة منقسمة على طاجن الروبيان، فخلّ طلبك من المقلي.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Yanbu%20Al-Balad%20Fish%20Restaurant",
+   "page": "https://yanbu.naifalduraywish.com/eat.html",
+   "note": "يوميًا 12 ظهرًا إلى 12 ليلًا حسب صفحة نوفمبر 2026. عن ريستورانت غورو"
+  },
+  {
+   "id": "e-usul-tarikhiya",
+   "name": "أصول القهوة، فرع التاريخية",
+   "area": "حي الصور، قريب من البلد القديم",
+   "about": "فرع لمقهى ينبعاوي في حي الصور، على خطوات من البيوت القديمة، وأكثر ما يمدحه زواره الجلسة الخارجية. يفتح العصر، وهو أنسب وقت للمشي في البلد.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A3%D8%B5%D9%88%D9%84%20%D8%A7%D9%84%D9%82%D9%87%D9%88%D8%A9%20%D9%81%D8%B1%D8%B9%20%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A%D8%A9%20%D9%8A%D9%86%D8%A8%D8%B9",
+   "page": "https://yanbu.naifalduraywish.com/eat.html",
+   "note": "يوميًا 4 عصرًا إلى 2 ليلًا حسب صفحة نوفمبر 2026. عن ريستورانت غورو"
+  },
+  {
+   "id": "e-ful-yanbu",
+   "name": "فول ينبع",
+   "area": "طريق عمر بن عبدالعزيز",
+   "about": "فوّال على أصوله: سفري فقط، وله فترتان، من 5:30 الفجر إلى 11 الصباح، ثم من المغرب إلى 1 الليل. خذ جرتك وروح فيها للكورنيش.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%81%D9%88%D9%84%20%D9%8A%D9%86%D8%A8%D8%B9%20%D8%B7%D8%B1%D9%8A%D9%82%20%D8%B9%D9%85%D8%B1%20%D8%A8%D9%86%20%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2",
+   "page": "https://yanbu.naifalduraywish.com/eat.html",
+   "note": "5:30 إلى 11 صباحًا، ثم 6:30 مساءً إلى 1 ليلًا. عن ريستورانت غورو"
+  },
+  {
+   "id": "e-trio-novotel",
+   "name": "مطعم تريو، نوفوتيل ينبع",
+   "area": "طريق كورنيش الأمير عبدالمجيد، قريب من كورنيش ينبع البحر",
+   "about": "مطعم الفندق الذي يقابل الكورنيش، وقائمته عالمية للغداء والعشاء. ينفعك إذا أردت عشاء مرتبًا ثم مشي على البحر من نفس الموقف.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Novotel%20Yanbu",
+   "page": "https://yanbu.naifalduraywish.com/eat.html",
+   "note": "تأكد من ساعات المطعم مع الفندق. عن أكور"
+  },
+  {
+   "id": "e-bardisi",
+   "name": "حلويات طيبة، برديسي إخوان",
+   "area": "وسط البلد، ينبع البحر، قريب من البلد القديم",
+   "about": "محل حلويات في وسط البلد، والاسم على لوحته لعائلة برديسي. خذ منه علبة وأنت طالع من جولة البلد القديم.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AD%D9%84%D9%88%D9%8A%D8%A7%D8%AA%20%D8%B7%D9%8A%D8%A8%D8%A9%20%D8%A8%D8%B1%D8%AF%D9%8A%D8%B3%D9%8A%20%D8%A5%D8%AE%D9%88%D8%A7%D9%86%20%D9%8A%D9%86%D8%A8%D8%B9",
+   "page": "https://yanbu.naifalduraywish.com/eat.html",
+   "note": "الدوام غير منشور عندنا، فاتصل قبل. عن فورسكوير"
+  },
+  {
+   "id": "e-walkway",
+   "name": "قهوة الممشى",
+   "area": "شارع الممشى، ينبع البحر",
+   "about": "الاسم يشرح المكان: مقهى على شارع الممشى في ينبع البحر. اجعله آخر المشي أو أوله، وتأكد أنه يعمل قبل ما تقصده لأن صفحته بلا تاريخ.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D9%87%D9%88%D8%A9%20%D8%A7%D9%84%D9%85%D9%85%D8%B4%D9%89%20Walkway%20Cafe%20%D9%8A%D9%86%D8%A8%D8%B9",
+   "page": "https://yanbu.naifalduraywish.com/eat.html",
+   "note": "الدوام غير منشور عندنا، فاتصل قبل. عن فورسكوير"
+  },
+  {
+   "id": "e-calimero",
+   "name": "محمصة ومقهى كاليميرو",
+   "area": "شارع الكورنيش، ينبع البحر",
+   "about": "محمصة على شارع الكورنيش، فالبن يتحمّص والبحر قريب منه. تقييمه عند زوار فورسكوير فوق 8 من 10، وله فرع ثانٍ في ينبع البحر.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AD%D9%85%D8%B5%D8%A9%20%D9%88%D9%85%D9%82%D9%87%D9%89%20%D9%83%D8%A7%D9%84%D9%8A%D9%85%D9%8A%D8%B1%D9%88%20%D9%8A%D9%86%D8%A8%D8%B9",
+   "page": "https://yanbu.naifalduraywish.com/eat.html",
+   "note": "الدوام غير منشور عندنا، فاتصل قبل. عن فورسكوير"
+  },
+  {
+   "id": "e-sadu",
+   "name": "سدو",
+   "area": "شارع جعفر بن أبي طالب، ينبع البحر",
+   "about": "الناس تجيه للفطور أولًا، وهو أكثر ما مدحوه في كلامهم هذا العام مع هدوء الجلسة. ويكمل بعدها غداء وعشاء من الشوربة إلى الستيك.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D8%AF%D9%88%20Sadu%20%D9%84%D8%A7%D9%88%D9%86%D8%AC%20%D9%8A%D9%86%D8%A8%D8%B9",
+   "page": "https://yanbu.naifalduraywish.com/eat.html",
+   "note": "من 6 صباحًا إلى 1 ليلًا، والخميس والسبت إلى 2، والجمعة يبدأ 1 ظهرًا. عن ريستورانت غورو"
+  },
+  {
+   "id": "e-kanan-mandi",
+   "name": "مطعم كنان المندي",
+   "area": "شارع سعد بن النعمان، ينبع البحر",
+   "about": "مندي يمني يقول عنه زائر إنه على أصوله، وزائر ثانٍ ذكر أنهم زادوه رز من غير حساب. تنفعك زيارته إذا تعبت من السمك أيام الرحلة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D9%83%D9%86%D8%A7%D9%86%20%D8%A7%D9%84%D9%85%D9%86%D8%AF%D9%8A%20%D9%8A%D9%86%D8%A8%D8%B9",
+   "page": "https://yanbu.naifalduraywish.com/eat.html",
+   "note": "يوميًا 11 صباحًا إلى 11:30 مساءً. عن ريستورانت غورو"
+  },
+  {
+   "id": "e-wast-albalad",
+   "name": "وسط البلد",
+   "area": "طريق عمر بن عبدالعزيز، ينبع البحر",
+   "about": "طعمية وفلافل على فترتين، الأولى من قبل السادسة فجرًا إلى الضحى والثانية من المغرب. جاره في نفس الطريق فول ينبع، فاجمع فطورك من الاثنين.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D9%88%D8%B3%D8%B7%20%D8%A7%D9%84%D8%A8%D9%84%D8%AF%20%D8%B7%D8%B1%D9%8A%D9%82%20%D8%B9%D9%85%D8%B1%20%D8%A8%D9%86%20%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2%20%D9%8A%D9%86%D8%A8%D8%B9",
+   "page": "https://yanbu.naifalduraywish.com/eat.html",
+   "note": "5:45 إلى 11:30 صباحًا، ثم 6:30 مساءً إلى 12 ليلًا. عن ريستورانت غورو"
+  },
+  {
+   "id": "e-rimal-bahar",
+   "name": "رمال البحر للأسماك",
+   "area": "مقابل حي الإسكان، ينبع البحر",
+   "about": "هنا الناجح هو المشوي، من الروبيان إلى الهامور، ومعه طاجن روبيان. الزوار ذكروا أسعارًا معقولة للغداء وموقف سيارات مجاني.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Rimal%20Albahar%20for%20Fish%20Yanbu",
+   "page": "https://yanbu.naifalduraywish.com/eat.html",
+   "note": "يوميًا 11:30 صباحًا إلى 12:15 ليلًا. عن ريستورانت غورو"
+  },
+  {
+   "id": "e-areekah-rima",
+   "name": "عريكة ريما",
+   "area": "طريق أملج، ينبع البحر",
+   "about": "محل للعريكة، وصفها أحد زواره بأنها طرية وحلاها خفيف وقشطتها موزونة. يفتح 5 الفجر، ثم يرجع من العصر إلى 2 الليل.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Areekah%20Rima%20Yanbu",
+   "page": "https://yanbu.naifalduraywish.com/eat.html",
+   "note": "5 صباحًا إلى 12 ظهرًا، ثم 4 عصرًا إلى 2 ليلًا. عن ريستورانت غورو"
+  },
+  {
+   "id": "e-habbar-ahmar",
+   "name": "مطعم أسماك الحبار الأحمر",
+   "area": "حي الميناء، ينبع البحر، قريب من البلد القديم",
+   "about": "أقرب عنوان سمك لجهة الميناء والمنطقة التاريخية. شيفه له من يمدحه بالاسم على المقلي والروبيان المشوي، وفي المقابل اشتكى زائران في الخريف من ترتيب المكان، فالسفري حل وسط.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A7%D8%B3%D9%85%D8%A7%D9%83%20%D8%A7%D9%84%D8%AD%D8%A8%D8%A7%D8%B1%20%D8%A7%D9%84%D8%A7%D8%AD%D9%85%D8%B1%20%D9%8A%D9%86%D8%A8%D8%B9",
+   "page": "https://yanbu.naifalduraywish.com/eat.html",
+   "note": "يوميًا 11 صباحًا إلى 12:30 ليلًا. عن ريستورانت غورو"
+  },
+  {
+   "id": "e-bayt-lobster",
+   "name": "بيت اللوبستر",
+   "area": "حي السبوح، ينبع",
+   "about": "الاسم لوبستر، لكن طلب الزوار الذي يتكرر هو برياني الروبيان والشوربة البحرية بالكريمة. وله طاولات خارجية والجو فيه بسيط.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D9%8A%D8%AA%20%D8%A7%D9%84%D9%84%D9%88%D8%A8%D8%B3%D8%AA%D8%B1%20%D9%8A%D9%86%D8%A8%D8%B9%20%D8%AD%D9%8A%20%D8%A7%D9%84%D8%B3%D8%A8%D9%88%D8%AD",
+   "page": "https://yanbu.naifalduraywish.com/eat.html",
+   "note": "يوميًا 10 صباحًا إلى 11:30 مساءً. عن ريستورانت غورو"
+  },
+  {
+   "id": "e-yasmine-hi",
+   "name": "مطعم الياسمين، هوليداي إن ينبع",
+   "area": "فندق هوليداي إن، ينبع البحر",
+   "about": "بوفيه عشاء كل ليلة بفكرة مختلفة، والقائمة العادية تبدأ من البحري وتنتهي بالعالمي. خيار مرتب لو كنت مع كبار سن وتبي طاولة وخدمة فندق.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Holiday%20Inn%20Yanbu%20Yasmine%20Restaurant",
+   "page": "https://yanbu.naifalduraywish.com/eat.html",
+   "note": "تأكد من ساعات البوفيه مع الفندق. عن آي إتش جي"
+  },
+  {
+   "id": "e-ibis-kitchen",
+   "name": "مطبخ إيبيس، فندق إيبيس ينبع",
+   "area": "شارع الملك عبدالعزيز، ينبع",
+   "about": "معلومة تفيد البحّارة وأهل الغوص: فطور الفندق مكتوب أنه يبدأ 4 الفجر ويمتد إلى الظهر. وباقي اليوم سمك مشوي وباستا ولحوم من القائمة أو البوفيه.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Ibis%20Yanbu",
+   "page": "https://yanbu.naifalduraywish.com/eat.html",
+   "note": "الفطور من 4 صباحًا إلى 12 ظهرًا حسب صفحة الفندق، واسأل عنه لغير النزلاء. عن أكور"
+  },
+  {
+   "id": "e-hawa-lebanon",
+   "name": "مطعم هواء لبنان",
+   "area": "طريق الملك عبدالعزيز، ينبع",
+   "about": "مازة كاملة قبل المشاوي، ومنها حمص الشمندر والكبة باللبن. يناسب الجمعات الكبيرة لأنه يسوي بوفيه مناسبات مدحه زائر هذا الشهر، وله قعدة برا.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Hawa%20Lebanon%20Restaurant%20Yanbu",
+   "page": "https://yanbu.naifalduraywish.com/eat.html",
+   "note": "من 11:30 صباحًا إلى 1 ليلًا، والخميس والجمعة إلى 2. عن ريستورانت غورو"
+  },
+  {
+   "id": "e-durrat-radwa",
+   "name": "مطاعم درة رضوى للشعبيات",
+   "area": "شارع عثمان بن عفان، ينبع البحر",
+   "about": "شعبيات باسم جبل رضوى، من 5:30 الفجر إلى ما بعد منتصف الليل. صفحته تذكر السفري وحده، فخذ أكلك معك لطلعة الوادي أو البحر.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%A7%D8%B9%D9%85%20%D8%AF%D8%B1%D8%A9%20%D8%B1%D8%B6%D9%88%D9%89%20%D9%84%D9%84%D8%B4%D8%B9%D8%A8%D9%8A%D8%A7%D8%AA%20%D9%8A%D9%86%D8%A8%D8%B9",
+   "page": "https://yanbu.naifalduraywish.com/eat.html",
+   "note": "يوميًا 5:30 صباحًا إلى 1:30 ليلًا، والجمعة من 12 ظهرًا. عن ريستورانت غورو"
+  },
+  {
+   "id": "e-nujoom-yemen",
+   "name": "مطعم نجوم اليمن",
+   "area": "طريق علي بن أبي طالب، ينبع البحر",
+   "about": "فطور يمني على فترتين مثل فوّالات زمان، من 5 الفجر إلى 11 ثم من المغرب. زواره في الخريف مدحوا السعر والنظافة قبل أي شيء ثاني.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D9%86%D8%AC%D9%88%D9%85%20%D8%A7%D9%84%D9%8A%D9%85%D9%86%20%D8%B7%D8%B1%D9%8A%D9%82%20%D8%B9%D9%84%D9%8A%20%D8%A8%D9%86%20%D8%A3%D8%A8%D9%8A%20%D8%B7%D8%A7%D9%84%D8%A8%20%D9%8A%D9%86%D8%A8%D8%B9",
+   "page": "https://yanbu.naifalduraywish.com/eat.html",
+   "note": "5 إلى 11 صباحًا، ثم 5 مساءً إلى 1 ليلًا. عن ريستورانت غورو"
+  },
+  {
+   "id": "e-mina-fish",
+   "name": "مطعم المينا للأسماك",
+   "area": "طريق الملك عبدالله، ينبع البحر",
+   "about": "محل قديم وشعبي بكلام أحد زواره، يمدح أكله ويخصم من الخدمة. السمك والروبيان على الشواية هما الطلب الأوضح، وقسم العوائل يحتاج ترتيب على رأي زائر ثانٍ.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A7%D9%84%D8%B9%D9%88%D8%A7%D8%A6%D9%84%20%D8%A7%D9%84%D9%85%D9%8A%D9%86%D8%A7%20%D9%84%D9%84%D8%A3%D8%B3%D9%85%D8%A7%D9%83%20%D9%8A%D9%86%D8%A8%D8%B9",
+   "page": "https://yanbu.naifalduraywish.com/eat.html",
+   "note": "يوميًا 11 صباحًا إلى 12 ليلًا. عن ريستورانت غورو"
+  },
+  {
+   "id": "e-usturat-bahr",
+   "name": "مطعم أسطورة البحر",
+   "area": "شمال ينبع البحر",
+   "about": "مكتوب أنه يفتح 24 ساعة، وهذا نادر في مطاعم السمك هنا. طاجن الروبيان والمقلي هما الممدوحان، والسفري أضعف لأن أحدهم استلمه بارد، فكل عندهم.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A3%D8%B3%D8%B7%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%20%D9%8A%D9%86%D8%A8%D8%B9",
+   "page": "https://yanbu.naifalduraywish.com/eat.html",
+   "note": "مكتوب أنه يفتح 24 ساعة. عن ريستورانت غورو"
+  },
+  {
+   "id": "e-alba",
+   "name": "Alba restaurant and cafe",
+   "area": "التراث، ينبع",
+   "about": "الموقع والإطلالة سبقوا الأكل في كلام الزوار، والمديح للأجواء وسرعة الخدمة. اطلب باستا أو ريزوتو، واترك الستيك لأن أحدهم وجده بلا طعم.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Alba%20restaurant%20and%20cafe%20Yanbu",
+   "page": "https://yanbu.naifalduraywish.com/eat.html",
+   "note": "يوميًا 6 صباحًا إلى 12 ليلًا، والخميس والجمعة إلى 1. عن ريستورانت غورو"
+  }
+ ]
+}
