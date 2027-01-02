@@ -81,3 +81,6 @@ if(rt){var tb=$$('[role=tab]'),pl=$$('[role=tabpanel]',rt),ln=$$('.rt',rt),pp=$$
   var ids=tb[k].dataset.ids.split(' ');pp.forEach(function(p){p.classList.toggle('dim',ids.indexOf(p.dataset.k)<0)});rt.classList.toggle('nomap',!ids[0])};
  tb.forEach(function(t,k){on(t,'click',function(){rs(k)});on(t,'keydown',function(e){var s={ArrowLeft:1,ArrowRight:-1}[e.key];if(s){var n=(k+s+tb.length)%tb.length;tb[n].focus();rs(n)}})});rs(0)}
 })();
+
+/* naif-counter: عدّاد زيارات GoatCounter، بدون كوكيز. يعمل على naifalduraywish.com وفروعه فقط */
+(function(h){if(!/(^|\.)naifalduraywish\.com$/.test(h))return;window.goatcounter={path:function(p){return h+p.split('?')[0]}};var s=document.createElement('script');s.async=true;s.src='https://gc.zgo.at/count.js';s.setAttribute('data-goatcounter','https://naifalduraywish.goatcounter.com/count');document.head.appendChild(s)})(location.hostname);
